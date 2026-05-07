@@ -101,7 +101,7 @@ public class Ejercicio11 {
 
 	private static void verSaldo() {
 		
-		System.out.println("Saldo actual: "+ saldoActual);
+		System.out.println("Saldo actual: $"+ saldoActual);
 		
 	}
 
